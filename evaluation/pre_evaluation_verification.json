@@ -1,0 +1,99 @@
+{
+  "verified_at": "2026-12-26T12:40:19.770457+00:00",
+  "manifest": {
+    "chunking": {
+      "chunk_overlap_tokens": 30,
+      "chunk_size_tokens": 200,
+      "embedding_model_id": "sentence-transformers/all-MiniLM-L6-v2",
+      "embedding_model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+    },
+    "dataset_version": "phase4-eval-v1",
+    "document_id_to_filename": {
+      "264e3a641ef0edf49a948234376f679d35bd10111e096bb680484f4641e930d2": "distractors.pdf",
+      "39ad15779a5901048fdb66bdc99d405cdf37f5adf4b8b6d023330cb36d3ffc21": "storage_indexes.pdf",
+      "4b51810bc7c71c18e5dc8dd5b8ba0998ca3481eadc534fc2ebb79c70892a8535": "transactions.pdf",
+      "8269edeeaa0a41f6622ca15d38a2e329aca720696ec34e90f667eaf3eb00fb76": "distributed_systems.pdf"
+    },
+    "evidence_verified": true,
+    "pdfs": [
+      {
+        "chunk_count": 9,
+        "document_id": "4b51810bc7c71c18e5dc8dd5b8ba0998ca3481eadc534fc2ebb79c70892a8535",
+        "filename": "transactions.pdf",
+        "page_count": 9,
+        "sha256": "4b51810bc7c71c18e5dc8dd5b8ba0998ca3481eadc534fc2ebb79c70892a8535",
+        "size_bytes": 8854
+      },
+      {
+        "chunk_count": 9,
+        "document_id": "39ad15779a5901048fdb66bdc99d405cdf37f5adf4b8b6d023330cb36d3ffc21",
+        "filename": "storage_indexes.pdf",
+        "page_count": 9,
+        "sha256": "39ad15779a5901048fdb66bdc99d405cdf37f5adf4b8b6d023330cb36d3ffc21",
+        "size_bytes": 8615
+      },
+      {
+        "chunk_count": 9,
+        "document_id": "8269edeeaa0a41f6622ca15d38a2e329aca720696ec34e90f667eaf3eb00fb76",
+        "filename": "distributed_systems.pdf",
+        "page_count": 9,
+        "sha256": "8269edeeaa0a41f6622ca15d38a2e329aca720696ec34e90f667eaf3eb00fb76",
+        "size_bytes": 8567
+      },
+      {
+        "chunk_count": 9,
+        "document_id": "264e3a641ef0edf49a948234376f679d35bd10111e096bb680484f4641e930d2",
+        "filename": "distractors.pdf",
+        "page_count": 9,
+        "sha256": "264e3a641ef0edf49a948234376f679d35bd10111e096bb680484f4641e930d2",
+        "size_bytes": 8578
+      }
+    ],
+    "question_sha256": "9689dcaf3bd596a5b0a6d49359ff314233abb5037a74132de948675749e36bba",
+    "split_counts": {
+      "dev": {
+        "answerable": 5,
+        "unanswerable": 2
+      },
+      "heldout": {
+        "answerable": 15,
+        "unanswerable": 3
+      }
+    },
+    "total_chunks": 36,
+    "total_questions": 25
+  },
+  "manifest_sha256": "e07bbbd0e4bf26946124d53e37769a0576de79f29b756e2eb51c377e3a7409a7",
+  "models": {
+    "embedding": {
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "tokenizer_sha256": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+      "weights_sha256": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db"
+    },
+    "cross_encoder": {
+      "revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+      "tokenizer_sha256": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+      "weights_sha256": "821d1aa69520101d6e0737f78a042ae25b19e5cb9160701909d10434f4aeb0ae"
+    }
+  },
+  "configuration": {
+    "chunk_tokens": 200,
+    "overlap_tokens": 30,
+    "candidate_count": 10,
+    "top_k": 3,
+    "embedding_dimension": 384,
+    "embedding_batch": 2,
+    "rerank_batch": 2,
+    "rerank_max_length": 512,
+    "threads": 4,
+    "distance": "cosine",
+    "llm_enabled": false
+  },
+  "verification": {
+    "frozen_manifest_pdf_hashes_document_ids_evidence": true,
+    "unique_questions_disjoint_paraphrase_groups_split_counts": true,
+    "metric_hand_calculation": true,
+    "isolation": "Runner sets data, Chroma and index state under evaluation/.runtime/<split> before ingestion; only manifest PDFs are ingested.",
+    "pre_execution_regressions": "63 frontend passed; 56 backend passed, 2 live skipped"
+  }
+}

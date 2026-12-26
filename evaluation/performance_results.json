@@ -1,0 +1,421 @@
+{
+  "generated_at": "2026-12-26T12:41:04.850910+00:00",
+  "split": "dev",
+  "corpus": "4 frozen synthetic PDFs, 36 chunks, 34614 PDF bytes",
+  "hardware": {
+    "cpu": "Intel Core i5-11400H @ 2.70 GHz",
+    "cores": 6,
+    "logical_processors": 12,
+    "installed_ram_bytes": 8589934592,
+    "os": "Windows 11 Home Single Language 10.0.26300",
+    "python": "3.11.9",
+    "inference": "CPU only",
+    "torch_threads": 4
+  },
+  "method": "Fresh process, cached offline weights; 1 first search, 5 excluded warmups, 10 rounds x 5 answerable development questions. P95 uses nearest-rank ceil(.95*n). No HTTP/UI overhead.",
+  "cold_process_ms": {
+    "embedding_model_load_including_imports": 5384.388699996634,
+    "cross_encoder_model_load": 223.10420000576414,
+    "pdf_processing_including_extraction_chunking_persistence": 122.36520000442397,
+    "document_embedding_generation": 790.001800050959,
+    "index_creation_inclusive_embeddings": 1882.378800000879,
+    "index_creation_excluding_embeddings": 1092.37699994992
+  },
+  "first_search_after_indexing": {
+    "question_id": "Q001",
+    "baseline_ms": 31.4005999971414,
+    "rerank_ms": 231.94759999751113,
+    "total_ms": 263.35690000269096
+  },
+  "warm": {
+    "baseline_ms": {
+      "n": 50,
+      "median_ms": 26.11964999960037,
+      "p95_ms": 28.18910000496544,
+      "min_ms": 24.14429999771528,
+      "max_ms": 31.597199995303527
+    },
+    "rerank_ms": {
+      "n": 50,
+      "median_ms": 222.50014999735868,
+      "p95_ms": 237.9532999912044,
+      "min_ms": 208.4742000006372,
+      "max_ms": 295.39449998992495
+    },
+    "total_ms": {
+      "n": 50,
+      "median_ms": 249.3164500046987,
+      "p95_ms": 266.14819999667816,
+      "min_ms": 233.05090000212658,
+      "max_ms": 323.4969000041019
+    }
+  },
+  "samples": [
+    {
+      "round": 1,
+      "question_id": "Q001",
+      "baseline_ms": 25.75349999824539,
+      "rerank_ms": 224.16919999523088,
+      "total_ms": 249.93560000439174
+    },
+    {
+      "round": 1,
+      "question_id": "Q002",
+      "baseline_ms": 25.157999989460222,
+      "rerank_ms": 222.3016999923857,
+      "total_ms": 247.46779999986757
+    },
+    {
+      "round": 1,
+      "question_id": "Q003",
+      "baseline_ms": 27.005500000086613,
+      "rerank_ms": 230.0217000010889,
+      "total_ms": 257.0324999978766
+    },
+    {
+      "round": 1,
+      "question_id": "Q004",
+      "baseline_ms": 24.1636999999173,
+      "rerank_ms": 213.88419999857433,
+      "total_ms": 238.05270000593737
+    },
+    {
+      "round": 1,
+      "question_id": "Q005",
+      "baseline_ms": 26.653300010366365,
+      "rerank_ms": 224.33510000701062,
+      "total_ms": 250.99450000561774
+    },
+    {
+      "round": 2,
+      "question_id": "Q001",
+      "baseline_ms": 26.49129999917932,
+      "rerank_ms": 226.50000000430737,
+      "total_ms": 252.99800001084805
+    },
+    {
+      "round": 2,
+      "question_id": "Q002",
+      "baseline_ms": 25.483100005658343,
+      "rerank_ms": 250.394700007746,
+      "total_ms": 275.8839000016451
+    },
+    {
+      "round": 2,
+      "question_id": "Q003",
+      "baseline_ms": 26.2049000011757,
+      "rerank_ms": 224.94749999896158,
+      "total_ms": 251.15730000834446
+    },
+    {
+      "round": 2,
+      "question_id": "Q004",
+      "baseline_ms": 26.233700002194382,
+      "rerank_ms": 208.9741999952821,
+      "total_ms": 235.21279999113176
+    },
+    {
+      "round": 2,
+      "question_id": "Q005",
+      "baseline_ms": 27.21400000154972,
+      "rerank_ms": 213.73709999897983,
+      "total_ms": 240.95649999799207
+    },
+    {
+      "round": 3,
+      "question_id": "Q001",
+      "baseline_ms": 27.2116999985883,
+      "rerank_ms": 221.10300000349525,
+      "total_ms": 248.32080000487622
+    },
+    {
+      "round": 3,
+      "question_id": "Q002",
+      "baseline_ms": 25.248499994631857,
+      "rerank_ms": 216.19279999868013,
+      "total_ms": 241.447699998389
+    },
+    {
+      "round": 3,
+      "question_id": "Q003",
+      "baseline_ms": 25.37329999904614,
+      "rerank_ms": 219.36279999499675,
+      "total_ms": 244.74239999835845
+    },
+    {
+      "round": 3,
+      "question_id": "Q004",
+      "baseline_ms": 26.034399998025037,
+      "rerank_ms": 235.17450000508688,
+      "total_ms": 261.21450000209734
+    },
+    {
+      "round": 3,
+      "question_id": "Q005",
+      "baseline_ms": 27.492199995322153,
+      "rerank_ms": 228.671699995175,
+      "total_ms": 256.1695000040345
+    },
+    {
+      "round": 4,
+      "question_id": "Q001",
+      "baseline_ms": 25.847600001725368,
+      "rerank_ms": 222.30660000059288,
+      "total_ms": 248.15970000054222
+    },
+    {
+      "round": 4,
+      "question_id": "Q002",
+      "baseline_ms": 24.570800000219606,
+      "rerank_ms": 208.4742000006372,
+      "total_ms": 233.05090000212658
+    },
+    {
+      "round": 4,
+      "question_id": "Q003",
+      "baseline_ms": 24.990499994601123,
+      "rerank_ms": 220.64889999455772,
+      "total_ms": 245.64500000269618
+    },
+    {
+      "round": 4,
+      "question_id": "Q004",
+      "baseline_ms": 25.164399994537234,
+      "rerank_ms": 222.3037999938242,
+      "total_ms": 247.473200011882
+    },
+    {
+      "round": 4,
+      "question_id": "Q005",
+      "baseline_ms": 26.001099991844967,
+      "rerank_ms": 219.55290000187233,
+      "total_ms": 245.55990000953898
+    },
+    {
+      "round": 5,
+      "question_id": "Q001",
+      "baseline_ms": 27.90110000933055,
+      "rerank_ms": 232.0486999960849,
+      "total_ms": 259.9556999921333
+    },
+    {
+      "round": 5,
+      "question_id": "Q002",
+      "baseline_ms": 24.14429999771528,
+      "rerank_ms": 211.05600000009872,
+      "total_ms": 235.20680000365246
+    },
+    {
+      "round": 5,
+      "question_id": "Q003",
+      "baseline_ms": 27.25980000104755,
+      "rerank_ms": 226.85060001094826,
+      "total_ms": 254.11609999719076
+    },
+    {
+      "round": 5,
+      "question_id": "Q004",
+      "baseline_ms": 26.499700004933402,
+      "rerank_ms": 213.0128999997396,
+      "total_ms": 239.51820000365842
+    },
+    {
+      "round": 5,
+      "question_id": "Q005",
+      "baseline_ms": 25.62529999704566,
+      "rerank_ms": 227.50490000180434,
+      "total_ms": 253.13640000240412
+    },
+    {
+      "round": 6,
+      "question_id": "Q001",
+      "baseline_ms": 25.64160000474658,
+      "rerank_ms": 220.7075999904191,
+      "total_ms": 246.35469999338966
+    },
+    {
+      "round": 6,
+      "question_id": "Q002",
+      "baseline_ms": 26.9308999995701,
+      "rerank_ms": 211.25159999064635,
+      "total_ms": 238.18879999453202
+    },
+    {
+      "round": 6,
+      "question_id": "Q003",
+      "baseline_ms": 30.27130001282785,
+      "rerank_ms": 233.06610000145156,
+      "total_ms": 263.34309999947436
+    },
+    {
+      "round": 6,
+      "question_id": "Q004",
+      "baseline_ms": 25.567699995008297,
+      "rerank_ms": 220.93699999095406,
+      "total_ms": 246.5099000110058
+    },
+    {
+      "round": 6,
+      "question_id": "Q005",
+      "baseline_ms": 26.22049998899456,
+      "rerank_ms": 233.68370000389405,
+      "total_ms": 259.90980000642594
+    },
+    {
+      "round": 7,
+      "question_id": "Q001",
+      "baseline_ms": 28.18910000496544,
+      "rerank_ms": 237.9532999912044,
+      "total_ms": 266.14819999667816
+    },
+    {
+      "round": 7,
+      "question_id": "Q002",
+      "baseline_ms": 31.597199995303527,
+      "rerank_ms": 217.62130000570323,
+      "total_ms": 249.22500000684522
+    },
+    {
+      "round": 7,
+      "question_id": "Q003",
+      "baseline_ms": 25.52039999864064,
+      "rerank_ms": 230.11760000372306,
+      "total_ms": 255.6436000013491
+    },
+    {
+      "round": 7,
+      "question_id": "Q004",
+      "baseline_ms": 25.87469998979941,
+      "rerank_ms": 217.74069999810308,
+      "total_ms": 243.62059999839403
+    },
+    {
+      "round": 7,
+      "question_id": "Q005",
+      "baseline_ms": 26.21319999161642,
+      "rerank_ms": 219.33100000023842,
+      "total_ms": 245.54990000615362
+    },
+    {
+      "round": 8,
+      "question_id": "Q001",
+      "baseline_ms": 26.9280000065919,
+      "rerank_ms": 221.10650000104215,
+      "total_ms": 248.0395999882603
+    },
+    {
+      "round": 8,
+      "question_id": "Q002",
+      "baseline_ms": 26.936900001601316,
+      "rerank_ms": 237.60540000512265,
+      "total_ms": 264.54800000647083
+    },
+    {
+      "round": 8,
+      "question_id": "Q003",
+      "baseline_ms": 25.34739999100566,
+      "rerank_ms": 234.37609999382403,
+      "total_ms": 259.7299000044586
+    },
+    {
+      "round": 8,
+      "question_id": "Q004",
+      "baseline_ms": 27.212899993173778,
+      "rerank_ms": 216.28189999319147,
+      "total_ms": 243.5016999952495
+    },
+    {
+      "round": 8,
+      "question_id": "Q005",
+      "baseline_ms": 27.128899993840605,
+      "rerank_ms": 236.07169999741018,
+      "total_ms": 263.2061999902362
+    },
+    {
+      "round": 9,
+      "question_id": "Q001",
+      "baseline_ms": 26.205299989669584,
+      "rerank_ms": 237.06689999380615,
+      "total_ms": 263.27779999701306
+    },
+    {
+      "round": 9,
+      "question_id": "Q002",
+      "baseline_ms": 24.87390000896994,
+      "rerank_ms": 214.41840000625234,
+      "total_ms": 239.29789999965578
+    },
+    {
+      "round": 9,
+      "question_id": "Q003",
+      "baseline_ms": 28.096800000639632,
+      "rerank_ms": 295.39449998992495,
+      "total_ms": 323.4969000041019
+    },
+    {
+      "round": 9,
+      "question_id": "Q004",
+      "baseline_ms": 24.28560001135338,
+      "rerank_ms": 220.8307000109926,
+      "total_ms": 245.121999992989
+    },
+    {
+      "round": 9,
+      "question_id": "Q005",
+      "baseline_ms": 25.074200006201863,
+      "rerank_ms": 236.90439999336377,
+      "total_ms": 261.9835000077728
+    },
+    {
+      "round": 10,
+      "question_id": "Q001",
+      "baseline_ms": 26.70889999717474,
+      "rerank_ms": 222.69369999412447,
+      "total_ms": 249.4079000025522
+    },
+    {
+      "round": 10,
+      "question_id": "Q002",
+      "baseline_ms": 24.341099997400306,
+      "rerank_ms": 228.5950000077719,
+      "total_ms": 252.9413000011118
+    },
+    {
+      "round": 10,
+      "question_id": "Q003",
+      "baseline_ms": 25.444099999731407,
+      "rerank_ms": 226.17360000731423,
+      "total_ms": 251.6228000022238
+    },
+    {
+      "round": 10,
+      "question_id": "Q004",
+      "baseline_ms": 26.79550000175368,
+      "rerank_ms": 229.08109999843873,
+      "total_ms": 255.88179999613203
+    },
+    {
+      "round": 10,
+      "question_id": "Q005",
+      "baseline_ms": 25.20189998904243,
+      "rerank_ms": 213.45799999835435,
+      "total_ms": 238.66580000321846
+    }
+  ],
+  "memory_before": {
+    "available_ram_mb": 1986.1,
+    "working_set_mb": 81.7,
+    "peak_working_set_mb": 81.7,
+    "private_mb": 429.5,
+    "peak_private_mb": 429.5
+  },
+  "memory_final": {
+    "available_ram_mb": 1401.6,
+    "working_set_mb": 713.8,
+    "peak_working_set_mb": 716.3,
+    "private_mb": 1475.9,
+    "peak_private_mb": 1478.4
+  },
+  "vector_database_storage_bytes": 872612,
+  "limitations": "One cold-process observation, no reboot/disk-cache flush; memory is process-level Windows high-water counters (MiB despite _mb keys), not total machine usage. Index-exclusive time is inclusive time minus measured embedding calls."
+}
